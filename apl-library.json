@@ -1,0 +1,20 @@
+{
+  "name": "advai",
+  "package": "advai-cli",
+  "version": "1.0.0",
+  "title": "مكتبة advai للغة APL",
+  "description": "مكتبة advai للغة APL. كلمات عربية للغة APL تلف حزمة advai.",
+  "entry": "advai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "advai-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "advai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-advai"
+}
